@@ -3,7 +3,11 @@ import SEO from '@/components/SEO'
 export default function Privacy() {
   return (
     <>
-      <SEO title="Privacy Policy" description="Whisper Transcribe privacy policy. Learn how we protect your data — hint: we never see it." />
+      <SEO
+        title="Privacy Policy"
+        description="Whisper Transcribe privacy policy: your audio and video files are processed locally in-browser and are never uploaded to our servers."
+        keywords="privacy-first transcription, no upload transcription, local speech to text privacy"
+      />
 
       <article className="mx-auto max-w-3xl px-4 py-16">
         <h1 className="mb-8 text-3xl font-extrabold text-slate-900">Privacy Policy</h1>
@@ -36,7 +40,7 @@ export default function Privacy() {
           </p>
 
           <h2>Contact</h2>
-          <p>For privacy questions, contact us at privacy@whispertranscribe.com.</p>
+          <p>For privacy questions, contact us at privacy@supertexthub.com.</p>
         </div>
       </article>
     </>

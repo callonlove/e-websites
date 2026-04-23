@@ -1,0 +1,43 @@
+# Whisper Transcribe
+
+Website: https://supertexthub.com
+Type: Browser-based speech-to-text web app
+Primary language: English
+
+## Product Summary
+
+Whisper Transcribe is a free, privacy-first speech-to-text tool that runs in the browser.
+Audio and video files are processed locally on-device with Whisper-based inference.
+No account and no file upload are required for core transcription workflows.
+
+## Key Tool Pages
+
+- https://supertexthub.com/audio-to-text
+- https://supertexthub.com/video-to-text
+- https://supertexthub.com/mp3-to-text
+- https://supertexthub.com/wav-to-text
+- https://supertexthub.com/m4a-to-text
+- https://supertexthub.com/mp4-to-text
+- https://supertexthub.com/meeting-transcript
+- https://supertexthub.com/subtitle-generator
+- https://supertexthub.com/speech-to-text-online-free
+- https://supertexthub.com/local-speech-to-text
+- https://supertexthub.com/private-transcription-tool
+- https://supertexthub.com/podcast-transcription
+
+## Core Claims
+
+- Private transcription in browser
+- No upload for user media files
+- Support for common audio and video formats
+- Subtitle generation support (SRT/VTT workflows)
+
+## Policies
+
+- Privacy: https://supertexthub.com/privacy
+- Terms: https://supertexthub.com/terms
+
+## Crawling
+
+- Sitemap: https://supertexthub.com/sitemap.xml
+- Robots: https://supertexthub.com/robots.txt

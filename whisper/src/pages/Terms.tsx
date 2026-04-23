@@ -3,7 +3,10 @@ import SEO from '@/components/SEO'
 export default function Terms() {
   return (
     <>
-      <SEO title="Terms of Service" description="Terms of service for Whisper Transcribe — the free browser-based speech-to-text tool." />
+      <SEO
+        title="Terms of Service"
+        description="Terms of service for Whisper Transcribe, the free browser-based speech-to-text and audio/video transcription tool."
+      />
 
       <article className="mx-auto max-w-3xl px-4 py-16">
         <h1 className="mb-8 text-3xl font-extrabold text-slate-900">Terms of Service</h1>
@@ -35,7 +38,7 @@ export default function Terms() {
           </p>
 
           <h2>Contact</h2>
-          <p>For questions about these terms, contact us at legal@whispertranscribe.com.</p>
+          <p>For questions about these terms, contact us at legal@supertexthub.com.</p>
         </div>
       </article>
     </>

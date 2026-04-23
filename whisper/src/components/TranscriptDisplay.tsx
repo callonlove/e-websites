@@ -32,7 +32,7 @@ export default function TranscriptDisplay({ text, chunks }: TranscriptDisplayPro
   }
 
   return (
-    <div className="rounded-2xl border border-slate-200 bg-white">
+    <div className="rounded-2xl border border-slate-200 bg-white text-left">
       <div className="flex items-center justify-between border-b border-slate-200 px-5 py-3">
         <h3 className="font-semibold text-slate-900">Transcript</h3>
         <div className="flex gap-2">

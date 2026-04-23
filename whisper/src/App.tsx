@@ -8,6 +8,7 @@ import Terms from './pages/Terms'
 import About from './pages/About'
 import Blog from './pages/Blog'
 import BlogPost from './pages/BlogPost'
+import { TOOL_PAGES } from './lib/constants'
 
 export default function App() {
   return (
@@ -16,11 +17,9 @@ export default function App() {
       <Routes>
         <Route element={<Layout />}>
           <Route index element={<Home />} />
-          <Route path="audio-to-text" element={<ToolPage slug="audio-to-text" />} />
-          <Route path="video-to-text" element={<ToolPage slug="video-to-text" />} />
-          <Route path="mp3-to-text" element={<ToolPage slug="mp3-to-text" />} />
-          <Route path="meeting-transcript" element={<ToolPage slug="meeting-transcript" />} />
-          <Route path="subtitle-generator" element={<ToolPage slug="subtitle-generator" />} />
+          {TOOL_PAGES.map(tool => (
+            <Route key={tool.slug} path={tool.slug} element={<ToolPage slug={tool.slug} />} />
+          ))}
           <Route path="privacy" element={<Privacy />} />
           <Route path="terms" element={<Terms />} />
           <Route path="about" element={<About />} />

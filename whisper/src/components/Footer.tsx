@@ -4,6 +4,13 @@ const FOOTER_LINKS = [
   { to: '/audio-to-text', label: 'Audio to Text' },
   { to: '/video-to-text', label: 'Video to Text' },
   { to: '/mp3-to-text', label: 'MP3 to Text' },
+  { to: '/wav-to-text', label: 'WAV to Text' },
+  { to: '/m4a-to-text', label: 'M4A to Text' },
+  { to: '/mp4-to-text', label: 'MP4 to Text' },
+  { to: '/speech-to-text-online-free', label: 'Speech to Text Online' },
+  { to: '/local-speech-to-text', label: 'Local Speech to Text' },
+  { to: '/private-transcription-tool', label: 'Private Transcription' },
+  { to: '/podcast-transcription', label: 'Podcast Transcription' },
   { to: '/meeting-transcript', label: 'Meeting Transcript' },
   { to: '/subtitle-generator', label: 'Subtitle Generator' },
 ]

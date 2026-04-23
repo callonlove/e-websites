@@ -1,13 +1,56 @@
 import SEO from '@/components/SEO'
 import Transcriber from '@/components/Transcriber'
 import FAQ from '@/components/FAQ'
+import { FAQ_ITEMS } from '@/lib/constants'
+import { Link } from 'react-router-dom'
 
 export default function Home() {
+  const siteUrl = 'https://supertexthub.com'
+  const pageDescription = 'Free speech-to-text online for audio and video. Transcribe MP3, WAV, M4A, and MP4 in your browser with Whisper AI. Private, no upload, no sign-up.'
+
+  const softwareApplicationLd = {
+    '@context': 'https://schema.org',
+    '@type': 'SoftwareApplication',
+    name: 'Whisper Transcribe',
+    applicationCategory: 'MultimediaApplication',
+    operatingSystem: 'Any',
+    url: siteUrl,
+    description: pageDescription,
+    offers: {
+      '@type': 'Offer',
+      price: '0',
+      priceCurrency: 'USD',
+    },
+    featureList: [
+      'Speech-to-text for audio and video files',
+      'Runs locally in your browser',
+      'No upload required',
+      'Supports 99 languages',
+      'Exports TXT and SRT',
+    ],
+  }
+
+  const faqPageLd = {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: FAQ_ITEMS.map(item => ({
+      '@type': 'Question',
+      name: item.q,
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: item.a,
+      },
+    })),
+  }
+
   return (
     <>
       <SEO
-        title="Whisper Transcribe"
-        description="Free browser-based audio & video transcription powered by Whisper AI. No uploads, no registration — your files never leave your device."
+        title="Free Speech to Text Online"
+        description={pageDescription}
+        keywords="speech to text online free, browser speech to text, private transcription, whisper ai transcription"
+        canonical="https://supertexthub.com"
+        structuredData={[softwareApplicationLd, faqPageLd]}
       />
 
       {/* Hero */}
@@ -62,6 +105,90 @@ export default function Home() {
               <div className="mb-3 text-primary">{f.icon}</div>
               <h3 className="mb-1 font-semibold text-slate-900">{f.title}</h3>
               <p className="text-sm text-slate-500">{f.desc}</p>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      {/* Popular converters */}
+      <section className="mx-auto max-w-5xl px-4 pb-8">
+        <h2 className="mb-4 text-2xl font-bold text-slate-900">Popular Speech-to-Text Converters</h2>
+        <div className="flex flex-wrap gap-3">
+          {[
+            { to: '/audio-to-text', label: 'Audio to Text' },
+            { to: '/video-to-text', label: 'Video to Text' },
+            { to: '/mp3-to-text', label: 'MP3 to Text' },
+            { to: '/wav-to-text', label: 'WAV to Text' },
+            { to: '/m4a-to-text', label: 'M4A to Text' },
+            { to: '/mp4-to-text', label: 'MP4 to Text' },
+            { to: '/subtitle-generator', label: 'Subtitle Generator' },
+          ].map(link => (
+            <Link
+              key={link.to}
+              to={link.to}
+              className="rounded-full border border-slate-300 bg-white px-4 py-2 text-sm font-medium text-slate-700 transition-colors hover:border-primary hover:text-primary"
+            >
+              {link.label}
+            </Link>
+          ))}
+        </div>
+      </section>
+
+      {/* Keyword hubs */}
+      <section className="mx-auto max-w-5xl px-4 py-10">
+        <h2 className="mb-6 text-2xl font-bold text-slate-900">Explore by Use Case</h2>
+        <div className="grid gap-6 md:grid-cols-2">
+          {[
+            {
+              title: 'Online Transcription',
+              links: [
+                { to: '/speech-to-text-online-free', label: 'Speech to Text Online Free' },
+                { to: '/whisper-transcription-online', label: 'Whisper Transcription Online' },
+                { to: '/video-transcription-online', label: 'Video Transcription Online' },
+                { to: '/no-signup-transcription-online', label: 'No Signup Transcription' },
+              ],
+            },
+            {
+              title: 'Local & Browser',
+              links: [
+                { to: '/local-speech-to-text', label: 'Local Speech to Text' },
+                { to: '/browser-based-transcription', label: 'Browser-Based Transcription' },
+                { to: '/offline-transcription-in-browser', label: 'Offline Browser Transcription' },
+                { to: '/on-device-speech-to-text', label: 'On-Device Speech to Text' },
+              ],
+            },
+            {
+              title: 'Private & Secure',
+              links: [
+                { to: '/private-transcription-tool', label: 'Private Transcription Tool' },
+                { to: '/secure-speech-to-text', label: 'Secure Speech to Text' },
+                { to: '/confidential-audio-transcription', label: 'Confidential Audio Transcription' },
+                { to: '/no-upload-audio-transcription', label: 'No Upload Audio Transcription' },
+              ],
+            },
+            {
+              title: 'Scenario Pages',
+              links: [
+                { to: '/podcast-transcription', label: 'Podcast Transcription' },
+                { to: '/interview-transcription', label: 'Interview Transcription' },
+                { to: '/lecture-transcription', label: 'Lecture Transcription' },
+                { to: '/journalist-interview-transcription', label: 'Journalist Interview Transcription' },
+              ],
+            },
+          ].map(group => (
+            <div key={group.title} className="rounded-xl border border-slate-200 bg-white p-5">
+              <h3 className="mb-3 text-lg font-semibold text-slate-900">{group.title}</h3>
+              <div className="flex flex-wrap gap-2">
+                {group.links.map(link => (
+                  <Link
+                    key={link.to}
+                    to={link.to}
+                    className="rounded-full border border-slate-300 bg-white px-3 py-1.5 text-xs font-medium text-slate-700 transition-colors hover:border-primary hover:text-primary"
+                  >
+                    {link.label}
+                  </Link>
+                ))}
+              </div>
             </div>
           ))}
         </div>

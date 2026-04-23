@@ -3,7 +3,11 @@ import SEO from '@/components/SEO'
 export default function About() {
   return (
     <>
-      <SEO title="About" description="Learn about Whisper Transcribe — the free, private, browser-based speech-to-text tool." />
+      <SEO
+        title="About Whisper Transcribe"
+        description="Learn how Whisper Transcribe delivers private speech-to-text in your browser using Whisper AI, WebAssembly, and local processing."
+        keywords="about whisper transcribe, browser speech to text, private transcription technology"
+      />
 
       <article className="mx-auto max-w-3xl px-4 py-16">
         <h1 className="mb-8 text-3xl font-extrabold text-slate-900">About Whisper Transcribe</h1>

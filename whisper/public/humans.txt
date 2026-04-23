@@ -1,0 +1,16 @@
+/* TEAM */
+Project: Whisper Transcribe
+Site: https://supertexthub.com
+Focus: Private browser speech-to-text and subtitle workflows
+
+/* TECHNOLOGY */
+Frontend: React, TypeScript, Vite
+Inference: Whisper via Transformers.js and ONNX Runtime Web
+Hosting: Cloudflare Pages
+
+/* CONTACT */
+Privacy: privacy@supertexthub.com
+Legal: legal@supertexthub.com
+
+/* THANKS */
+Open source communities behind Whisper, Transformers.js, ONNX Runtime, React, and Vite.
